@@ -14,6 +14,9 @@ DOMAIN-SUFFIX,alicesw.org
 DOMAIN-SUFFIX,missav.ai
 DOMAIN-SUFFIX,javbus.com
 
+#LTX资源库
+DOMAIN-SUFFIX,dpdns.org
+
 
 #图床
 DOMAIN-SUFFIX,chunwood.com

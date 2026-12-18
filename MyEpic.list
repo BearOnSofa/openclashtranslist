@@ -1,0 +1,28 @@
+# Epic Games / Fortnite / EasyAntiCheat / Unreal Engine
+# 用途：让同一 Epic 平台的所有域名命中同一个规则目标，避免商店与 CDN 被不同规则拆走
+# 参考：ACL4SSR Epic.list、blackmatrix7 ios_rule_script Epic
+
+# Epic 本体 / 启动器 / 商店 / 账号 / 下载
+DOMAIN-SUFFIX,epicgames.com
+DOMAIN-SUFFIX,epicgames.dev
+DOMAIN-SUFFIX,epicgamescdn.com
+DOMAIN,epicgames-download1.akamaized.net
+
+# Fortnite / EasyAntiCheat
+DOMAIN-SUFFIX,fortnite.com
+DOMAIN-SUFFIX,easyanticheat.net
+DOMAIN-SUFFIX,eac-cdn.com
+DOMAIN-SUFFIX,easy.ac
+
+# Unreal Engine
+DOMAIN-SUFFIX,unrealengine.com
+DOMAIN-SUFFIX,unrealtournament.com
+
+# 客服与其他 Epic 游戏
+DOMAIN-SUFFIX,helpshift.com
+DOMAIN-SUFFIX,paragon.com
+DOMAIN-SUFFIX,playparagon.com
+DOMAIN-SUFFIX,battlebreakers.com
+DOMAIN-SUFFIX,roborecall.com
+DOMAIN-SUFFIX,shadowcomplex.com
+DOMAIN-SUFFIX,spyjinx.com
